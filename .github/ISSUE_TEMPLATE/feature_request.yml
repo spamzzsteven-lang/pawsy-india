@@ -1,0 +1,46 @@
+name: "Suggest a Feature"
+description: "Recommend a new feature or improvement for Pawsy India."
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping improve Pawsy India! Please don't share private or sensitive information. This suggestion will be public."
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What feature would you like us to add?
+      description: Explain your idea.
+      placeholder: "I suggest adding..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why would this feature be useful?
+      description: What problem would it solve for pet owners or providers?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Which area does this relate to?
+      options:
+        - Pet owner experience
+        - Service provider experience
+        - Safety and trust
+        - Pet health and care
+        - Accessibility and languages
+        - Privacy and security
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else you want to suggest?
+    validations:
+      required: false
