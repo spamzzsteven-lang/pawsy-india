@@ -1,0 +1,38 @@
+name: "General Feedback"
+description: "Share your experience, concerns, or thoughts about Pawsy India."
+title: "[Feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping us improve Pawsy India! This feedback will be public. Please do not share phone numbers, email addresses, home addresses, passwords, or private information."
+
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - Overall experience
+        - Safety concern
+        - Accessibility or language
+        - Pet owner feedback
+        - Service provider feedback
+        - Privacy and security
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Tell us what you think
+      description: Share your experience, concern, or idea.
+      placeholder: "I think Pawsy India..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What could we do better?
+    validations:
+      required: false
