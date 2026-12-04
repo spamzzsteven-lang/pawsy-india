@@ -1,1 +1,37 @@
+name: "Report a Problem"
+description: "Report a bug or something that isn't working."
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not share passwords or personal information. This issue is public."
 
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce the problem
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "Example: Android, Chrome"
+    validations:
+      required: false
